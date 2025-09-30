@@ -1,4 +1,4 @@
-# Projeto UC2 – Robô Desviador de Obstáculos
+
 
 ## Requisitos
 
