@@ -19,7 +19,7 @@
 ### 6. Escreva ou cole o código
 * Na tela em branco do IDE, digite ou cole o código do robô.
 
-### 7. * Verifique o código
+### 7. Verifique o código
 * Clique no botão ✔ (Verificar/Compilar) no canto superior esquerdo.
 * Se aparecer “Compilação concluída”, está tudo certo.
 
