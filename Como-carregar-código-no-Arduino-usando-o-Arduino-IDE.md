@@ -1,4 +1,4 @@
-### ## 1. Instale o Arduino IDE
+### 1. Instale o Arduino IDE
 * Baixe no site oficial: [Software-Arduino-IDE](https://www.arduino.cc/en/software.)
 * Instale no computador.
 
