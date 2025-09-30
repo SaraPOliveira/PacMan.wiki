@@ -1,8 +1,8 @@
 # Projeto UC2 – Robô Desviador de Obstáculos
 
-## O que é o Projeto:
+## Requisitos
 
-- Robô autônomo desenvolvido para desviar de obstáculos usando sensores ultrassônicos;
+- Componentes utilizados (Arduino UNO, sensor ultrassônico HC-SR04, motor driver L298N, chassis, rodas, bateria, jumper e motor movido a bateria.).
 - Qual problema resolve ou qual é o objetivo: aprendizado de eletrônica, programação Arduino, lógica de sensores;
 
 -- Foto do Robô -- 
