@@ -6,4 +6,4 @@
 - Qual problema resolve ou qual é o objetivo: aprendizado de eletrônica, programação Arduino, lógica de sensores;
 
 -- Foto do Robô --
-![alt](file:///C:/Users/sara.poliveira1/Downloads/M%C3%ADdia.jfif)
+![alt](Mídia.jfif)
