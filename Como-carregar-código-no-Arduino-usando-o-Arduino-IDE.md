@@ -26,4 +26,4 @@
 8. Carregue para o Arduino
 * Clique no botão → (Upload/Carregar).
 
-Link do código utilizado: ponteH.ino
+Link do código utilizado: [Robô-Desviador](https://github.com/SaraPOliveira/PacMan/blob/main/ponteH.ino)
