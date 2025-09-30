@@ -1,1 +1,1 @@
-© 2025 - Sara Oliveira - João Felipe - Nicolas Matheus - Anna Julia
+© 2025 
