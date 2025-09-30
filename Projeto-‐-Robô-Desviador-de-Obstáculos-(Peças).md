@@ -1,5 +1,3 @@
-# Projeto ‐ Robô Desviador de Obstáculos
-
 ## Requisitos
 
 ### Componentes utilizados:
