@@ -6,5 +6,5 @@
 - Qual problema resolve ou qual é o objetivo: aprendizado de eletrônica, programação Arduino, lógica de sensores;
 
 -- Foto do Robô --
-<img width="2448" height="3264" alt="Mídia" src="https://github.com/user-attachments/assets/5652e434-9565-48d4-9a10-52109b438381" />
-<img width="3264" height="2448" alt="Mídia-_1_" src="https://github.com/user-attachments/assets/98848a31-085b-4339-a643-03dab5d01fc3" />
+<img width="2448" height="2095" alt="robo" src="https://github.com/user-attachments/assets/cff53a7c-0a08-423d-aad1-e2b24d766d51" />
+<img width="2018" height="1619" alt="robo2" src="https://github.com/user-attachments/assets/fede5090-533b-4279-8543-fa73a3467de5" />
