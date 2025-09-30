@@ -21,5 +21,5 @@
 
 ### Softwares 
 - Arduino IDE
-- Biblioteca = Distance-Sensor by Tin Dao
+- Biblioteca = Distance-Sensor by Tin Dao Sensor ultrassônico HC-SR04
 
