@@ -1,5 +1,5 @@
 1. Instale o Arduino IDE
-* Baixe no site oficial: https://www.arduino.cc/en/software.
+* Baixe no site oficial: [Sftware-Arduino-IDE](https://www.arduino.cc/en/software.)
 * Instale no computador.
 
 2. Conecte o Arduino
