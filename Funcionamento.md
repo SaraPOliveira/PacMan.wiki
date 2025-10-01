@@ -1,5 +1,5 @@
 
-* Como ligar o robô.
+### Como ligar o robô.
 * Demonstração: passo a passo do comportamento esperado (andar para frente → detectar obstáculo → desviar).
 * Vídeos ou GIFs do robô funcionando (se possível).
 
