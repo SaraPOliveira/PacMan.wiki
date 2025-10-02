@@ -1,9 +1,9 @@
 
 # Como ligar o robô.
 Demonstração: passo a passo do comportamento esperado (andar para frente → detectar obstáculo → desviar).
-- ""
+- "Video com boa qualidade"
 Vídeos ou GIFs do robô funcionando (se possível).
-- ""
+- "Video com boa qualidade"
 
 ## 9. Referências
 
