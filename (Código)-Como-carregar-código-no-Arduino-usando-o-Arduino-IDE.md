@@ -26,4 +26,6 @@
 ### 8. Carregue para o Arduino
 * Clique no botão → (Upload/Carregar).
 
-Link do código utilizado: [Robô-Desviador](https://github.com/SaraPOliveira/PacMan/blob/main/ponteH.ino)
+
+* Código teste para verificar se o robô está funcionando corretamente:
+Link do código utilizado: [teste-de-funcionalidade](https://github.com/SaraPOliveira/PacMan/blob/main/teste-de-funcionalidade)
