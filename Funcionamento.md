@@ -14,5 +14,5 @@ Vídeos ou GIFs do robô funcionando (se possível).
 - [Como montar um kit de chassi robótico](https://roboticapratica.com.br/mecatronica.html)
 
 ### Documentação das bibliotecas.
-- [Sensor de Distância de Tyndao - HC-SR04](https://github.com/tindao64/Async-HC-SR04-Lib)
+- [Sensor de Distância by Tyndao - HC-SR04](https://github.com/tindao64/Async-HC-SR04-Lib)
 
