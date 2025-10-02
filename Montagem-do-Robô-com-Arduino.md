@@ -28,5 +28,5 @@
 * O GND da bateria também precisa ir no mesmo GND do Arduino e do L293D.
 
 <img width="700" height="500" alt="Vista-Esquemática" src="https://github.com/user-attachments/assets/21261906-90fc-4677-b5c7-5e72a94ce9c7" />
-<img width="700" height="500" alt="Montagem-Chassi" src="https://github.com/user-attachments/assets/c7f023dc-ff06-45ca-8768-734b740b0dea" />
+![Montagem do chassi](https://github.com/user-attachments/assets/e499e246-4d18-41ba-a271-1a2a4e098b8f)
 
