@@ -28,4 +28,4 @@
 
 
 * Código teste para verificar se o robô está funcionando corretamente:
-Link do código utilizado: [teste-de-funcionalidade](https://github.com/SaraPOliveira/PacMan/blob/main/teste-de-funcionalidade)
+Link do código utilizado: [teste-de-funcionalidade](https://github.com/SaraPOliveira/PacMan/blob/main/testeDeFuncionalidade.ino)
