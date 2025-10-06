@@ -1,8 +1,11 @@
 
 # Como ligar o robô.
-Demonstração: passo a passo do comportamento esperado (andar para frente → detectar obstáculo → desviar).
+
+### Demonstração: passo a passo do comportamento esperado (andar para frente → detectar obstáculo → desviar).
 - [Pac-Man no Labirinto](https://senacspedu-my.sharepoint.com/:v:/g/personal/nicolas_mrlopes_senacsp_edu_br/Ea9bFe-UDi1OvOOZ1O-RWukBkbopBffCPuzdc93RHdsndg?e=Lawgk8&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-- Link do Repositório com Código: [Pac-Man](https://github.com/SaraPOliveira/PacMan/blob/main/roboDesviadorDeObstaculos.ino) 
+
+### Link do Repositório com Código: 
+- [Pac-Man](https://github.com/SaraPOliveira/PacMan/blob/main/roboDesviadorDeObstaculos.ino) 
 
 ## 9. Referências
 
