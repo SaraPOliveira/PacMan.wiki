@@ -1,4 +1,4 @@
-# Projeto UC1 – Robô Desviador de Obstáculos
+# Projeto UC2 – Robô Desviador de Obstáculos
 
 ## O que é o Projeto:
 
